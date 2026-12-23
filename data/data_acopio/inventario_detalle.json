@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "sedeid": 1,
+        "insumoid": 1,
+        "stocka": 10,
+        "stockm": 4
+    },
+    {
+        "id": 2,
+        "sedeid": 1,
+        "insumoid": 2,
+        "stocka": 10,
+        "stockm": 3
+    },
+    {
+        "id": 3,
+        "sedeid": 2,
+        "insumoid": 3,
+        "stocka": 2,
+        "stockm": 1
+    },
+    {
+        "id": 4,
+        "sedeid": 1,
+        "insumoid": 4,
+        "stocka": 10,
+        "stockm": 1
+    },
+    {
+        "id": 5,
+        "sedeid": 3,
+        "insumoid": 5,
+        "stocka": 3,
+        "stockm": 1
+    },
+    {
+        "id": 6,
+        "sedeid": 3,
+        "insumoid": 6,
+        "stocka": 67,
+        "stockm": 1
+    },
+    {
+        "id": 7,
+        "sedeid": 1,
+        "insumoid": 7,
+        "stocka": 40,
+        "stockm": 5
+    },
+    {
+        "id": 8,
+        "sedeid": 3,
+        "insumoid": 8,
+        "stocka": 12,
+        "stockm": 0
+    },
+    {
+        "id": 9,
+        "sedeid": 1,
+        "insumoid": 9,
+        "stocka": 4,
+        "stockm": 3
+    },
+    {
+        "id": 10,
+        "sedeid": 2,
+        "insumoid": 10,
+        "stocka": 27,
+        "stockm": 20
+    },
+    {
+        "id": 11,
+        "sedeid": 3,
+        "insumoid": 11,
+        "stocka": 4,
+        "stockm": 3
+    },
+    {
+        "id": 12,
+        "sedeid": 4,
+        "insumoid": 12,
+        "stocka": 5,
+        "stockm": 3
+    },
+    {
+        "id": 13,
+        "sedeid": 1,
+        "insumoid": 13,
+        "stocka": 1,
+        "stockm": 1
+    },
+    {
+        "id": 14,
+        "sedeid": 1,
+        "insumoid": 14,
+        "stocka": 5,
+        "stockm": 99
+    },
+    {
+        "id": 15,
+        "sedeid": 3,
+        "insumoid": 15,
+        "stocka": 20,
+        "stockm": 10
+    },
+    {
+        "id": 16,
+        "sedeid": 4,
+        "insumoid": 16,
+        "stocka": 5,
+        "stockm": 0
+    },
+    {
+        "id": 17,
+        "sedeid": 3,
+        "insumoid": 17,
+        "stocka": 1,
+        "stockm": 0
+    },
+    {
+        "id": 18,
+        "sedeid": 4,
+        "insumoid": 18,
+        "stocka": 20,
+        "stockm": 0
+    }
+]

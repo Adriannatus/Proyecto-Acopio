@@ -1,0 +1,82 @@
+[
+    {
+        "id": 9,
+        "id_sede": 1,
+        "nombre": "Sabanas",
+        "descripcion": "Sabanas de tela.",
+        "categoriaid": 3,
+        "unidad_medida": "Unidad"
+    },
+    {
+        "id": 10,
+        "id_sede": 2,
+        "nombre": "Agua Potable",
+        "descripcion": "Agua potable para las familias.",
+        "categoriaid": 2,
+        "unidad_medida": "Botellones de 20 litros"
+    },
+    {
+        "id": 11,
+        "id_sede": 3,
+        "nombre": "Bultos de Harina",
+        "descripcion": "Bultos de harina de maíz blanco.",
+        "categoriaid": 2,
+        "unidad_medida": "Bultos de 20 unidades (1kg C/U)"
+    },
+    {
+        "id": 12,
+        "id_sede": 4,
+        "nombre": "Jabón",
+        "descripcion": "Caja de Jabones sin olor.",
+        "categoriaid": 0,
+        "unidad_medida": "Caja de jabones (10 unidades)"
+    },
+    {
+        "id": 13,
+        "id_sede": 1,
+        "nombre": "Bultos de Harina",
+        "descripcion": "Bultos de harina de maíz blanco.",
+        "categoriaid": 2,
+        "unidad_medida": "Bultos de 20 unidades (1kg C/U)"
+    },
+    {
+        "id": 14,
+        "id_sede": 1,
+        "nombre": "Galletitas de dinosuario",
+        "descripcion": "Galletitas horneadas a mano",
+        "categoriaid": 2,
+        "unidad_medida": "Bandejita de 10  galletas"
+    },
+    {
+        "id": 15,
+        "id_sede": 3,
+        "nombre": "Maquinillas de afeitar",
+        "descripcion": "Macinas bronco idk",
+        "categoriaid": 0,
+        "unidad_medida": "Paquete de 5 unidades"
+    },
+    {
+        "id": 16,
+        "id_sede": 4,
+        "nombre": "Maquinillas de afeitar",
+        "descripcion": "Macinas bronco idk",
+        "categoriaid": 0,
+        "unidad_medida": "Paquete de 5 unidades"
+    },
+    {
+        "id": 17,
+        "id_sede": 3,
+        "nombre": "Sabanas",
+        "descripcion": "Sabanas de tela.",
+        "categoriaid": 3,
+        "unidad_medida": "Unidad"
+    },
+    {
+        "id": 18,
+        "id_sede": 4,
+        "nombre": "Agua Potable",
+        "descripcion": "Agua potable para las familias.",
+        "categoriaid": 2,
+        "unidad_medida": "Botellones de 20 litros"
+    }
+]

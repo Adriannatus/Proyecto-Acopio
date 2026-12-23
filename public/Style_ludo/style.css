@@ -1,0 +1,243 @@
+:root {
+    --sage: #939c81;
+    --sage-light: #b8bd9f;
+    --slate: #b3b8bc;
+    --ivory: #ebebe1;
+    --ink: var(--institution-black);
+    --muted: #69716b;
+    --line: #e5e5dc;
+    --white: var(--institution-white);
+    --nav-bg: #53634f;
+    --nav-accent: #d49a7b;
+    --nav-highlight: #e7ece0;
+    --institution-red: #9c3d46;
+    --institution-red-soft: #f4e9e7;
+    --institution-black: #191919;
+    --institution-white: #fff;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.acopio-navbar {
+    padding: .65rem clamp(.75rem, 2vw, 1.5rem);
+    background: var(--nav-bg);
+    box-shadow: 0 .35rem 1.25rem rgba(52, 58, 53, .12);
+}
+
+.acopio-navbar .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
+    margin-right: 1.25rem;
+    color: var(--white);
+    font-size: .875rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.acopio-navbar .navbar-brand:hover {
+    color: var(--white);
+}
+
+.navbar-brand-icon {
+    display: block;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex: 0 0 3.5rem;
+    padding: .08rem;
+    border: 1px solid rgba(255, 255, 255, .55);
+    border-radius: .7rem;
+    background: var(--ivory);
+    object-fit: contain;
+}
+
+.navbar-brand-name {
+    font-size: .875rem;
+    letter-spacing: .01em;
+}
+
+.navbar-brand-section {
+    margin-left: .1rem;
+    padding-left: .7rem;
+    border-left: 1px solid rgba(255, 255, 255, .42);
+    color: var(--nav-highlight);
+    font-size: .875rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+}
+
+.acopio-navbar .navbar-nav {
+    gap: .2rem;
+}
+
+.acopio-navbar .nav-link {
+    padding: .55rem .7rem;
+    border-radius: .55rem;
+    color: var(--white);
+    font-size: .875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color .18s ease, color .18s ease;
+}
+
+.acopio-navbar .nav-link:hover,
+.acopio-navbar .nav-link:focus-visible {
+    background: rgba(231, 236, 224, .16);
+    color: var(--nav-highlight);
+}
+
+.acopio-navbar .nav-link[aria-current="page"] {
+    background: color-mix(in srgb, var(--nav-accent) 24%, transparent);
+    color: var(--white);
+    font-weight: 750;
+}
+
+.acopio-navbar .navbar-toggler {
+    border-color: rgba(231, 236, 224, .55);
+}
+
+.acopio-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.ludo-main {
+    width: min(100% - 2rem, 76rem);
+    margin: 0 auto;
+    padding: clamp(2rem, 5vw, 3.75rem) 0;
+    text-align: left;
+}
+
+.module-heading {
+    max-width: 46rem;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+}
+
+.module-eyebrow {
+    margin: 0 0 .55rem;
+    color: #68725f;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+
+.module-heading h1 {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 750;
+    letter-spacing: -.035em;
+}
+
+.module-heading > p:last-child {
+    max-width: 40rem;
+    margin: .75rem auto 0;
+    color: var(--muted);
+    line-height: 1.65;
+}
+
+.game-panel {
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    border: 1px solid transparent;
+    border-radius: 1rem;
+    background: var(--institution-white);
+    box-shadow: none;
+}
+
+.game-panel-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: .5rem;
+}
+
+.game-panel-heading .module-eyebrow {
+    margin-bottom: .35rem;
+}
+
+.game-panel .module-eyebrow {
+    color: var(--institution-red);
+}
+
+#nivelInfo {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+    font-weight: 700;
+}
+
+.game-instructions {
+    margin: .55rem 0 1rem;
+    color: var(--muted);
+    line-height: 1.55;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto 1.25rem;
+    background-color: #728363;
+    border: 3px solid var(--sage);
+    border-radius: .75rem;
+    box-shadow: 0 5px 22px rgba(52, 58, 53, .12);
+}
+
+.controles-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem;
+    margin: 1rem auto .25rem;
+}
+
+.btn-estilizado {
+    padding: .7rem 1.25rem;
+    border: 1px solid var(--institution-red);
+    border-radius: .55rem;
+    background-color: var(--institution-red);
+    color: var(--white);
+    font: 700 .9rem Arial, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(52, 58, 53, .12);
+    transition: background-color .2s ease, transform .2s ease;
+}
+
+.btn-estilizado:hover {
+    background-color: #82343c;
+    transform: translateY(-2px);
+}
+
+.btn-estilizado:focus-visible {
+    outline: 3px solid var(--sage-light);
+    outline-offset: 3px;
+}
+
+@media (max-width: 576px) {
+    .ludo-main {
+        width: min(100% - 1.25rem, 76rem);
+        padding: 1.5rem 0;
+    }
+
+    .game-panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .controles-menu {
+        gap: .5rem;
+    }
+
+    .btn-estilizado {
+        padding: .65rem .85rem;
+    }
+}

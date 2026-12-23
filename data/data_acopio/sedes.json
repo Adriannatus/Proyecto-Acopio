@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nombre": "Sede principal de Lara",
+        "estado": "Lara",
+        "ubicacion": "Barquisimeto",
+        "cantidadp": 10,
+        "stockt": 0,
+        "contacto": "contacto@ejemplo.com"
+    },
+    {
+        "id": 2,
+        "nombre": "Sede Tovar",
+        "estado": "Mérida",
+        "ubicacion": "En paralelo a la principal",
+        "cantidadp": 55,
+        "stockt": 0,
+        "contacto": "kerrykapija@elpepe.com"
+    },
+    {
+        "id": 3,
+        "nombre": "Sede Tucupita",
+        "estado": "Delta Amacuro",
+        "ubicacion": "En paralelo a la Avenida",
+        "cantidadp": 5,
+        "stockt": 2,
+        "contacto": "0412-335-8852"
+    },
+    {
+        "id": 4,
+        "nombre": "Sede Tucupita 2",
+        "estado": "Delta Amacuro",
+        "ubicacion": "Yup",
+        "cantidadp": 120,
+        "stockt": 0,
+        "contacto": "451234860142"
+    }
+]

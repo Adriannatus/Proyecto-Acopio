@@ -1,0 +1,66 @@
+[
+    {
+        "id": "44a47bc25e89d6ab",
+        "name": "Aitton",
+        "password": "$2y$10$bTsyPP40NY5CnN0JOmRF0O3qyLPvvD4ryfQjuQi754nVIcGNly1V.",
+        "email": "aittonparra@gmail.com",
+        "tipo": "2",
+        "role": "Administrador",
+        "bio": "Me gusta el pan",
+        "sede_id": 1,
+        "avatar": "public/uploads/acopio/avatars/5a29bfb8e5974112fb8e73bc0090bbab.png",
+        "login_cycles": 9
+    },
+    {
+        "id": "74fad5e4d77a2ae2",
+        "name": "Manoloneitor",
+        "password": "$2y$10$0dodb2rV9pJJtB/eUvyb2uUbD1IroeSkcHxkQ2/eg22yTsChgJo4q",
+        "email": "patatitamanola@gmail.com",
+        "tipo": "1",
+        "role": "Usuario",
+        "bio": "",
+        "sede_id": 1
+    },
+    {
+        "id": "b94402b78ae63f1a",
+        "name": "Administrador",
+        "password": "$2y$10$owYQJXXIQa5ZwGlP.feQAuFHUqqt.O75NQ8gQmAEhKNIX3H1atYdy",
+        "email": "admin@gmail.com",
+        "tipo": "2",
+        "role": "Administrador",
+        "bio": "",
+        "avatar": "public/uploads/acopio/avatars/bb0bbea8ae364e676c6ffb6d45377c0b.jpg",
+        "login_cycles": 13
+    },
+    {
+        "id": "87b38efc9d340365",
+        "name": "Giorno",
+        "password": "$2y$10$WL2pLx1JYAhoh6iAZLConeMe/EQpGxzfLovgbRqIZFexCAToKi7di",
+        "email": "giogio@gmail.com",
+        "tipo": "1",
+        "role": "Usuario",
+        "bio": "",
+        "sede_id": 3,
+        "login_cycles": 1
+    },
+    {
+        "id": "c4fb36404c473614",
+        "name": "mau",
+        "password": "$2y$10$utDjn2RKNQ/bn1paJ975ZeFfzhWBTX.1YleWJwXIiKA8IWysrJcwy",
+        "email": "valdesmauro210@gmail.com",
+        "tipo": "1",
+        "role": "Usuario",
+        "bio": "",
+        "sede_id": 1
+    },
+    {
+        "id": "6a306f4967e2810a",
+        "name": "Adrian Szinavel",
+        "password": "$2y$10$4X6gbUd/lOj5GvqBJWASHeM88FAROhKKJR6986T4OP5/3CyiqHESi",
+        "email": "dickg0383@gmail.com",
+        "tipo": "1",
+        "role": "Usuario",
+        "bio": "",
+        "sede_id": 2
+    }
+]

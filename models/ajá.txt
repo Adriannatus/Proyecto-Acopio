@@ -1,0 +1,1 @@
+Modelos relacionales por carpetas y modelos compartidos (posiblemente usuarios)

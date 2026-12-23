@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <script src="/views/acopio/js/confirmacion_entrada.js"></script>
+    <script src="/views/acopio/js/numeric-only.js"></script>
+    <form action="../../controller/controller_acopio/entrada_suministro.php" method="POST">
+        <label for="sede">Sede</label>
+        <input type="text" id="sede" name="sede" required><br><br>
+
+        <label for="cantidad">Cantidad:</label>
+        <input type="text" id="cantidad" name="cantidad" inputmode="numeric" pattern="[0-9]*" data-numeric-only data-min="1" required><br><br>
+
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" name="fecha" required><br><br>
+
+        <input type="submit" value="Registrar Entrada">
+
+    </form>
+
+    
+</body>
+</html>

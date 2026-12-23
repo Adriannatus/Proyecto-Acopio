@@ -1,0 +1,78 @@
+[
+    {
+        "id": 1,
+        "tipo": "salida",
+        "origen": 3,
+        "destino_sede": 4,
+        "insumoid": 15,
+        "cantidad": 5,
+        "fecha": "2026-11-01",
+        "user_id": "44a47bc25e89d6ab",
+        "solicitud_id": 4
+    },
+    {
+        "id": 2,
+        "tipo": "entrada",
+        "origen": 3,
+        "destino_sede": 4,
+        "insumoid": 16,
+        "cantidad": 5,
+        "fecha": "2026-11-01",
+        "user_id": "44a47bc25e89d6ab",
+        "solicitud_id": 4
+    },
+    {
+        "id": 3,
+        "tipo": "salida",
+        "origen": 1,
+        "destino_sede": 3,
+        "insumoid": 9,
+        "cantidad": 1,
+        "fecha": "2026-11-08",
+        "user_id": "44a47bc25e89d6ab",
+        "solicitud_id": 5
+    },
+    {
+        "id": 4,
+        "tipo": "entrada",
+        "origen": 1,
+        "destino_sede": 3,
+        "insumoid": 17,
+        "cantidad": 1,
+        "fecha": "2026-11-08",
+        "user_id": "44a47bc25e89d6ab",
+        "solicitud_id": 5
+    },
+    {
+        "id": 5,
+        "tipo": "entrada",
+        "origen": 0,
+        "destino_sede": 2,
+        "insumoid": 10,
+        "cantidad": 37,
+        "fecha": "2026-11-08",
+        "user_id": "b94402b78ae63f1a"
+    },
+    {
+        "id": 6,
+        "tipo": "salida",
+        "origen": 2,
+        "destino_sede": 4,
+        "insumoid": 10,
+        "cantidad": 20,
+        "fecha": "2026-11-08",
+        "user_id": "b94402b78ae63f1a",
+        "traslado_id": 6
+    },
+    {
+        "id": 7,
+        "tipo": "entrada",
+        "origen": 2,
+        "destino_sede": 4,
+        "insumoid": 18,
+        "cantidad": 20,
+        "fecha": "2026-11-08",
+        "user_id": "b94402b78ae63f1a",
+        "traslado_id": 6
+    }
+]

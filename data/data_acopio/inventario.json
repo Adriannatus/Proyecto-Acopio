@@ -1,0 +1,14 @@
+[
+    {
+        "sede": "Sede 1",
+        "fecha": "2024-06-01",
+        "personas": 10,
+        "suministro": 160
+    },
+    {
+        "sede": "Sede 2",
+        "fecha": "2024-05-01",
+        "personas": 100,
+        "suministro": 100
+    }
+]

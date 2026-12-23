@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "usuario_o_sede": "Juan",
+        "nombre_alerta": "Falta de panes",
+        "descripcion": "Ocupo un par de panes para Tucupita",
+        "prioridad": "alta"
+    },
+    {
+        "id": 2,
+        "usuario_o_sede": "Sede Principal",
+        "nombre_alerta": "Falta de mantas",
+        "descripcion": "Ocupo un par de mantas para Lara y tal",
+        "prioridad": "media"
+    },
+    {
+        "id": 3,
+        "usuario_o_sede": "Sede Kerry Kapija",
+        "nombre_alerta": "SE NOS MUEREN LOS NIÑOS",
+        "descripcion": "AUXILIO AAAAAAAAAAA",
+        "prioridad": "alta"
+    }
+]

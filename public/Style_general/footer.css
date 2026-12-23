@@ -1,0 +1,36 @@
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem 1.5rem;
+    margin-top: auto;
+    padding: 1rem clamp(1rem, 3vw, 2rem);
+    border-top: 1px solid #6f5a46;
+    background: #5b4636;
+    color: #f4eee6;
+    font-size: .75rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer strong {
+    color: #fffaf3;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .25rem;
+    }
+}
+
+@media print {
+    .site-footer {
+        display: none;
+    }
+}

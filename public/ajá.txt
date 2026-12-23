@@ -1,0 +1,1 @@
+styles.ccs para cada modulo y uno que será compartido para los demas.
